@@ -1,38 +1,51 @@
 # Calfuniarki — Germán Burgos
 
-Artista transdisciplinario, desarrollador e investigador.  
-Patagonia Argentina · Comarca Andina del Paralelo 42.
+**Artista transdisciplinario, docente, desarrollador e investigador.**
+Patagonia Argentina · Comarca Andina del Paralelo 42
 
 ---
 
 ## Sobre mí
 
-Trabajo en la intersección entre **cosmovisión mapuche**, **tecnología** e **instalación inmersiva**.  
-Licenciado en Cinematografía y Nuevos Medios · Maestrando en Humanidades Digitales (UNTREF).  
-Coordinador del Área Audiovisual — ESRN N° 30, El Bolsón.  
-Fundador del Lof Proyecto Comunitario (más de 20 años de trabajo territorial).
+Trabajo en la intersección entre la **cosmovisión mapuche**, las **humanidades digitales decoloniales**, la **educación** y la **instalación inmersiva**.
+
+- Maestrando en Humanidades Digitales (UNTREF), en etapa de tesis
+- Licenciado en Cinematografía y Nuevos Medios y Profesor para la Educación Secundaria
+- Especialista Docente en Educación y TIC
+- Coordinador del Área Audiovisual, ESRN N° 30, El Bolsón (desde 2018)
+- Fundador de la Asociación LOF Proyecto Comunitario (inclusión digital desde 2003)
+
+---
+
+## Investigación
+
+**Hacia un archivo inmersivo:** memorias nativas, tecnología y Humanidades Digitales decoloniales.
+
+- 📄 *The Immersive Archive as Transferable Protocol*, working paper (v2.0, 2026, sin revisión por pares): [10.5281/zenodo.20805431](https://doi.org/10.5281/zenodo.20805431)
+- 🎤 Ponencia aceptada para el VII Congreso de la Asociación Argentina de Humanidades Digitales (Viedma, 2026)
+- 🧭 Prototipo funcional: [archivo.lof.org.ar](https://archivo.lof.org.ar)
 
 ---
 
 ## Proyectos activos
 
-### AMUTUY — Santuario Sensorial
-Instalación inmersiva interactiva que integra cosmovisión mapuche con physical computing.  
-El kultrun como interfaz · Raspberry Pi · Sensores ultrasónicos y capacitivos · Audio en mapudungun.  
-Investigación en curso · Humanidades Digitales UNTREF.
+### AMUTUY — Memoria viva del bosque interior
+Obra inmersiva con paisajes sonoros, performance ritual, video 360° y audio binaural. El kultrun como interfaz, con Raspberry Pi y sensores.
 
-### Momento Zen
-App Android de meditación guiada con sistema de streaks y suscripción.  
-Desarrollada en Flutter · Publicada en Google Play.
+### [Cápsula de Espera](https://calfuniarki.com/capsula-de-espera/)
+Un capítulo de AMUTUY sobre un test genético, el viaje de la muestra y la espera como obra.
 
-### KimunAI
-App Android con inteligencia artificial.  
-Nombre en mapudungun: *kimün* = conocimiento.  
-En desarrollo · Flutter.
+### [Calendario Sur](https://calfuniarki.com/calendario-sur/)
+Serie artística iniciada en 2005: trece lunas para el hemisferio sur.
 
-### calfuniarki.com
-Sitio web personal — identidad digital, archivo y proceso creativo.  
-Desarrollado con GitHub Pages.
+### [Aula Nodal](https://www.aulanodal.com)
+Formación y recursos para docentes que integran tecnología con sentido pedagógico.
+
+### [KimunAI](https://play.google.com/store/apps/details?id=com.nacer.kimun_ai)
+Notas con inteligencia artificial y dictado por voz. *Kimün* significa conocimiento en mapuzungun. Flutter · Google Play.
+
+### [Momento Zen](https://play.google.com/store/apps/details?id=com.nacer.momento_zen)
+Pausas conscientes con sonidos de naturaleza, respiración guiada y recordatorios. Flutter · Google Play.
 
 ---
 
@@ -44,6 +57,6 @@ Desarrollado con GitHub Pages.
 
 ## Contacto
 
-🌐 [calfuniarki.com](https://calfuniarki.com)  
-📷 [@calfuniarki](https://instagram.com/calfuniarki)  
+🌐 [calfuniarki.com](https://calfuniarki.com)
+📷 [@calfuniarki](https://instagram.com/calfuniarki)
 📍 El Bolsón, Patagonia Argentina
